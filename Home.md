@@ -16,3 +16,9 @@ Install tvheadEnd
 ```
 sudo apt-get install tvheadend
 ```
+Configuration:
+```
+port=9981
+User=admin
+Passowrd=trinity
+```
